@@ -13,7 +13,6 @@
 ```
 vineyard_monitor/
 ├── launch.sh              скрипт запуска
-├── README.md              эта инструкция
 ├── disease_map.py         NodeB — веб-сервер, приём LoRa, карта в браузере
 ├── zone_robot.py          NodeA — обход рядов, отправка позиции и зон болезней
 └── vineyard_config.json   конфигурация поля (координаты, границы, ряды)
